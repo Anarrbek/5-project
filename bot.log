@@ -1,0 +1,23 @@
+2025-12-16 23:33:55,697 ERROR: AMO create failed for {'name': 'An', 'phone': '+996501033847', 'user_id': 7044861734, 'timestamp': 1765906431}: AMO: запрос отклонён (402). Проверьте состояние аккаунта (подписку/баланс/ограничения) и права интеграции.
+Traceback (most recent call last):
+  File "C:\Users\user\Desktop\TGBOTT\main.py", line 139, in try_send_contact_to_amo
+    res = await create_contact(name=contact_data.get("name", ""), phone=contact_data["phone"])
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\Desktop\TGBOTT\amo.py", line 93, in create_contact
+    raise AMOError("AMO: запрос отклонён (402). Проверьте состояние аккаунта (подписку/баланс/ограничения) и права интеграции.")
+amo.AMOError: AMO: запрос отклонён (402). Проверьте состояние аккаунта (подписку/баланс/ограничения) и права интеграции.
+2025-12-16 23:34:00,712 ERROR: AMO create failed for {'name': 'An', 'phone': '+996501033847', 'user_id': 7044861734, 'timestamp': 1765906431, 'retry_count': 0, 'next_attempt': 1765906437}: AMO: запрос отклонён (402). Проверьте состояние аккаунта (подписку/баланс/ограничения) и права интеграции.
+Traceback (most recent call last):
+  File "C:\Users\user\Desktop\TGBOTT\main.py", line 139, in try_send_contact_to_amo
+    res = await create_contact(name=contact_data.get("name", ""), phone=contact_data["phone"])
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\Desktop\TGBOTT\amo.py", line 93, in create_contact
+    raise AMOError("AMO: запрос отклонён (402). Проверьте состояние аккаунта (подписку/баланс/ограничения) и права интеграции.")
+amo.AMOError: AMO: запрос отклонён (402). Проверьте состояние аккаунта (подписку/баланс/ограничения) и права интеграции.
+2025-12-16 23:34:00,717 INFO: Contact +996501033847 failed, retry_count=1, next attempt in 60 seconds
+2025-12-16 23:34:00,735 ERROR: Failed to write remaining pending file
+Traceback (most recent call last):
+  File "C:\Users\user\Desktop\TGBOTT\main.py", line 266, in pending_worker
+    f.writelines(remaining)
+    ~~~~~~~~~~~~^^^^^^^^^^^
+TypeError: write() argument must be str, not dict
